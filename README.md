@@ -8,11 +8,10 @@ Love-Link is a full-stack couples application built to give partners a private s
 
 | Authentication | Home | Messages | Check-ins |
 |---|---|---|---|
-| ![Authentication](<img width="1119" height="896" alt="image" src="https://github.com/user-attachments/assets/449c4335-eccd-49b6-a47a-c5ce48e82b35" />
-) | ![Home](<img width="1114" height="897" alt="image" src="https://github.com/user-attachments/assets/a8518f87-866f-4b59-b98e-3856213ad1ba" />
-) | ![Messages](<img width="1110" height="901" alt="image" src="https://github.com/user-attachments/assets/3090c62d-75c8-4b68-9a74-a3975e966f81" />
-) | ![Check-ins](<img width="403" height="393" alt="image" src="https://github.com/user-attachments/assets/8321ce4f-14b9-486e-9b03-4f5c15d2e470" />
-) |
+|<img width="1119" height="896" alt="image" src="https://github.com/user-attachments/assets/449c4335-eccd-49b6-a47a-c5ce48e82b35" />
+| ![Home](<img width="1114" height="897" alt="image" src="https://github.com/user-attachments/assets/a8518f87-866f-4b59-b98e-3856213ad1ba" />
+| ![Messages](<img width="1110" height="901" alt="image" src="https://github.com/user-attachments/assets/3090c62d-75c8-4b68-9a74-a3975e966f81" />
+| ![Check-ins](<img width="403" height="393" alt="image" src="https://github.com/user-attachments/assets/8321ce4f-14b9-486e-9b03-4f5c15d2e470" />|
 
 | Memories | Profile | Timeline |
 |---|---|---|
