@@ -6,19 +6,20 @@ Love-Link is a full-stack couples application built to give partners a private s
 
 ## 📱 Screenshots
 
-| Authentication Page| Home | Messages | Check-ins |
+| Authentication | Home | Messages | Check-ins |
 |---|---|---|---|
-|<img width="1101" height="802" alt="image" src="https://github.com/user-attachments/assets/e6014c05-7738-4651-9c48-27eec3610fae" /> 
-|<img width="1116" height="891" alt="image" src="https://github.com/user-attachments/assets/8b447a3c-037f-447c-b2df-255beec92366" />
-|<img width="1119" height="892" alt="image" src="https://github.com/user-attachments/assets/fe650c57-ae72-49ca-b0ab-b5fe9ccb50e9" />
-|<img width="1111" height="891" alt="image" src="https://github.com/user-attachments/assets/97dd550f-aca4-44c2-aede-46f9286e0a3b" />
+| ![Authentication](<img width="1119" height="896" alt="image" src="https://github.com/user-attachments/assets/449c4335-eccd-49b6-a47a-c5ce48e82b35" />
+) | ![Home](<img width="1114" height="897" alt="image" src="https://github.com/user-attachments/assets/a8518f87-866f-4b59-b98e-3856213ad1ba" />
+) | ![Messages](<img width="1110" height="901" alt="image" src="https://github.com/user-attachments/assets/3090c62d-75c8-4b68-9a74-a3975e966f81" />
+) | ![Check-ins](<img width="403" height="393" alt="image" src="https://github.com/user-attachments/assets/8321ce4f-14b9-486e-9b03-4f5c15d2e470" />
+) |
 
 | Memories | Profile | Timeline |
 |---|---|---|
-| <img width="1111" height="893" alt="image" src="https://github.com/user-attachments/assets/f8691e61-97b8-419a-bf95-e21c9abdbe9b" />
- | <img width="1115" height="890" alt="image" src="https://github.com/user-attachments/assets/4755f1f9-0a24-4c3c-9028-b3af7a3ce6b9" />
- | <img width="487" height="894" alt="image" src="https://github.com/user-attachments/assets/81bc3a37-c864-4239-92b6-1e3ec922c3c0" />
- |
+| ![Memories](<img width="434" height="409" alt="image" src="https://github.com/user-attachments/assets/1f299afa-a9b0-4947-925a-8f302c75528c" />
+) | ![Profile](<img width="1112" height="894" alt="image" src="https://github.com/user-attachments/assets/02143307-8ee9-43c7-864c-12ffef19fa72" />
+) | ![Timeline](<img width="1125" height="894" alt="image" src="https://github.com/user-attachments/assets/dd1dd8f5-6cf5-4eb5-83d8-d3abb7bf421c" />
+) |
 
 ## ✨ Features
 
