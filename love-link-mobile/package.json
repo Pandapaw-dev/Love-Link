@@ -1,7 +1,9 @@
 {
   "name": "love-link-mobile",
+  "description": "The mobile client for Love-Link, built with React Native and Expo.",
   "main": "expo-router/entry",
   "version": "1.0.0",
+  
   "scripts": {
     "start": "expo start",
     "reset-project": "node ./scripts/reset-project.js",
