@@ -4,6 +4,18 @@
 
 Love-Link is a full-stack couples application built to give partners a private space to stay connected, communicate, and share moments together.
 
+## 📱 Screenshots
+
+| Authentication Page| Home | Messages | Check-ins |
+|---|---|---|---|
+| ![Authentication Page](<img width="1101" height="802" alt="image" src="https://github.com/user-attachments/assets/e6014c05-7738-4651-9c48-27eec3610fae" />
+) (<img width="1116" height="891" alt="image" src="https://github.com/user-attachments/assets/8b447a3c-037f-447c-b2df-255beec92366" />
+)| ![Home](...) | ![Messages](...) | ![Check-ins](...) |
+
+| Memories | Profile | Timeline |
+|---|---|---|
+| ![Memories](...) | ![Profile](...) | ![Timeline](...) |
+
 ## ✨ Features
 
 - 💕 Couple pairing with a unique pairing code
