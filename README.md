@@ -1,82 +1,58 @@
-# Us — A Private App for Two
+# Love-Link
 
-A private relationship app for couples. Share daily check-ins, moods, messages, and more.
+> A private relationship app designed for two.
 
----
+Love-Link is a full-stack couples application built to give partners a private space to stay connected, communicate, and share moments together.
 
-## Local Setup
+## ✨ Features
 
-### Prerequisites
+- 💕 Couple pairing with a unique pairing code
+- 💬 Private messaging
+- ❤️ Daily love check-ins
+- 🔥 Check-in streak tracking
+- 😊 Shared mood updates
+- 📝 Daily message timeline
+- 💭 "Miss You" notifications
+- 🖼️ Shared memories
+- 🔐 Secure authentication
+- 🗄️ Persistent PostgreSQL data
 
-- **Node.js** 20 or higher — [nodejs.org](https://nodejs.org)
-- **pnpm** — install with `npm install -g pnpm`
-- **PostgreSQL** — [postgresql.org](https://www.postgresql.org/download/) or use a free cloud DB (Neon, Supabase, Railway)
+## 🛠️ Tech Stack
 
-### 1. Install dependencies
+**Mobile**
+- React Native
+- Expo
+- Expo Router
+- TypeScript
 
-```bash
-pnpm install
-```
+**Backend**
+- Node.js
+- Express
+- TypeScript
+- PostgreSQL
+- Drizzle ORM
 
-### 2. Set up environment variables
+**Tooling**
+- pnpm
+- Git
+- GitHub
 
-Copy the example file and fill in your values:
+## 📱 Screenshots
 
-```bash
-cp .env.example .env
-```
+<!-- Add screenshots of the application here -->
 
-Edit `.env`:
+## 🏗️ Architecture
 
-```env
-DATABASE_URL=postgresql://user:password@localhost:5432/love_app
-SESSION_SECRET=any-long-random-string
-```
+Love-Link is organized as a monorepo containing the mobile client, backend API, database layer, and shared libraries.
 
-### 3. Push the database schema
-
-```bash
-pnpm --filter @workspace/db run push
-```
-
-### 4. Start the app
-
-```bash
-pnpm dev
-```
-
-This starts both the API server (port 3001) and the frontend (port 5173) at the same time. Open [http://localhost:5173](http://localhost:5173) in your browser.
-
----
-
-## Project Structure
-
-```
+```text
+love-link/
+├── love-link-mobile/     # React Native / Expo application
 ├── artifacts/
-│   ├── api-server/     # Express API (port 3001 locally)
-│   └── love-app/       # React + Vite frontend (port 5173 locally)
+│   └── api-server/       # Backend API
 ├── lib/
-│   ├── api-client-react/  # Auto-generated React Query hooks
-│   ├── api-spec/          # OpenAPI spec (source of truth for API)
-│   ├── api-zod/           # Auto-generated Zod schemas
-│   └── db/                # Drizzle ORM schema + DB connection
-```
-
-## Features
-
-- **Auth** — register + login with session cookies
-- **Pairing** — link two accounts with a 6-character code
-- **Daily Love Check-in** — "I said I love you today" button with streak tracking
-- **Mood Check** — set your mood (happy / neutral / sad), visible to your partner
-- **Miss You Button** — instantly notify your partner
-- **Daily Message Timeline** — one short message per person per day
-- **Private Chat** — real-time messaging between partners
-
-## Deploying
-
-The app requires a PostgreSQL database. Any provider works — Neon, Supabase, Railway, or self-hosted.
-
-Set `DATABASE_URL` and `SESSION_SECRET` as environment variables in your hosting platform and deploy the two services:
-
-- **API**: `pnpm --filter @workspace/api-server run build && node artifacts/api-server/dist/index.cjs`
-- **Frontend**: `pnpm --filter @workspace/love-app run build` → serve the `artifacts/love-app/dist/public` folder as static files
+│   └── db/               # Database layer
+├── scripts/              # Project scripts
+├── package.json
+├── pnpm-workspace.yaml
+└── README.md
